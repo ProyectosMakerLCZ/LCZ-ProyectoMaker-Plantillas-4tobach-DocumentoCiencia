@@ -1,6 +1,6 @@
 # Nombre del Proyecto
 
-## Carátula
+## Portada
 - Nombre del proyecto  
 - Nombre del estudiante o integrantes  
 - Grado y sección  
@@ -19,26 +19,20 @@
 ## Introducción
 Descripción general del proyecto, su propósito y contexto.
 
----
-
-## Resumen
-Síntesis breve del proyecto (qué es, para qué sirve y cómo funciona).
 
 ---
 
-## Listado de siglas y acrónimos
-- **LED**: Diodo Emisor de Luz  
-- **CPU**: Unidad Central de Procesamiento  
 
----
-
-# Capítulo 1. Marco Teórico
+# Capítulo 1. Generalidades
 
 ## 1.1 Tema
 Descripción del tema principal del proyecto.
 
 ## 1.2 Planteamiento del problema
 Explicación clara del problema que se desea resolver.
+
+## Objetivos
+1 General 2 especificos
 
 ## 1.3 Solución técnica
 Descripción general de la solución propuesta.
@@ -51,46 +45,25 @@ Definición de conceptos técnicos utilizados en el proyecto.
 
 ---
 
-# Capítulo 2. Desarrollo del Proyecto
+# Capítulo 2. Modelo Fisico
 
 ## 2.1 Lista de materiales
 Tabla con los componentes utilizados.
 
-## 2.2 Diagrama de bloques
-Representación visual del funcionamiento general del sistema.
-
-## 2.3 Esquema del montaje
+## 2.2 Esquema del montaje
 Explicación del armado físico del proyecto.
 
-## 2.4 Tabla de nombre y función
-Descripción de cada componente y su función.
-
-## 2.5 Flujo de funcionamiento
-Pasos del funcionamiento del sistema.
-
-## 2.6 Funcionamiento del sistema
+## 2.3 Funcionamiento del sistema
 Explicación detallada de cómo opera el proyecto.
 
-## 2.7 Código de programación
-Código fuente utilizado en el proyecto.
+## 2.4 Guion del video
+Escribir guin realizado en clase de lengua
 
-## 2.8 Pruebas y resultados
+## 2.5 Pruebas y resultados
 Resultados obtenidos durante las pruebas del sistema.
 
-## 2.9 Dificultades encontradas
+## 2.6 Dificultades encontradas
 Problemas presentados y cómo fueron solucionados.
-
----
-
-# Bitácora del Proyecto
-
-## Fecha (YYYY-MM-DD)
-- **Actividad realizada:**  
-- **Avances:**  
-- **Problemas encontrados:**  
-- **Soluciones aplicadas / Estado:**  
-
-*(Se repite por cada sesión o semana de trabajo)*
 
 ---
 
